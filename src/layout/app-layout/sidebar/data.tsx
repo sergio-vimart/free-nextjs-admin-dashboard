@@ -27,24 +27,24 @@ export const navItems: NavItem[] = [
     key: "userProfile",
     path: "/profile",
   },
-  {
-    key: "forms",
-    icon: <ListIcon className="size-6" />,
-    subItems: [{ key: "formElements", path: "/form-elements", pro: false }],
-  },
-  {
-    key: "tables",
-    icon: <TableIcon className="size-6" />,
-    subItems: [{ key: "basicTables", path: "/basic-tables", pro: false }],
-  },
-  {
-    key: "pages",
-    icon: <PageIcon className="size-6" />,
-    subItems: [
-      { key: "blankPage", path: "/blank" },
-      { key: "error404", path: "/error-404" },
-    ],
-  },
+  //{
+  //  key: "forms",
+  //  icon: <ListIcon className="size-6" />,
+  //  subItems: [{ key: "formElements", path: "/form-elements", pro: false }],
+  //},
+  //{
+  //  key: "tables",
+  //  icon: <TableIcon className="size-6" />,
+  //  subItems: [{ key: "basicTables", path: "/basic-tables", pro: false }],
+  //},
+  //{
+  //  key: "pages",
+  //  icon: <PageIcon className="size-6" />,
+  //  subItems: [
+  //    { key: "blankPage", path: "/blank" },
+  //    { key: "error404", path: "/error-404" },
+  //  ],
+  //},
 ];
 
 export const othersItems: NavItem[] = [
